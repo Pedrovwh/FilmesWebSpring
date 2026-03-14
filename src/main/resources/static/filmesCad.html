@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Filmes</title>
+    <link rel="stylesheet" href="./css/filmesCad.css">
+</head>
+<body>
+    <h1>Cadastro de Filmes</h1>
+    <a href="index.html">Voltar para a página principal</a>
+    <form method="post" id="fdados" enctype="multipart/form-data">
+        <label for="titulo">Titulo:</label>
+        <input required type="text" name="titulo" id="titulo" placeholder="Digite o titulo do Filme...">
+        <label for="ano">Ano:</label>
+        <input required type="number" name="ano" id="ano" placeholder="Digite o ano do Filme...">
+        <label for="genero">Gênero:</label>
+        <select name="genero" id="genero">
+            <option value="">Selecione o gênero</option>
+        </select>
+        <label for="poster">Poster (opcional):</label>
+        <input type="file" name="poster" id="poster">
+    </form>
+    <button type="submit" onclick="cadastrarFilmePoster()">Cadastrar</button>
+</body>
+    <script src="./js/cadastroController.js"></script>
+</html>

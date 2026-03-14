@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script src="./js/indexController.js"></script>
+    <meta charset="UTF-8">
+    <title>Filmes Web</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body onload="carregarFilmeAleatorio()">
+    <div id="titulo">
+        <h2>Bem vindos ao Filmes Web</h2>
+    </div>
+    <div id="conteiner">
+        <p><b>Sugestão de Filme</b></p>
+
+        <div id="filme-sugerido">
+            <table>
+                <thead>
+                    <th>Titulo</th>
+                    <th>Ano</th>
+                    <th>Gênero</th>
+                </thead>
+                <tbody id="filme">
+
+                </tbody>
+            </table>
+        </div>
+        <div class="menus">
+            <p><a href="filmesPesq.html">Pesquise por filmes</a></p>
+            <p><a href="filmesCad.html">Cadastre um filme</a></p>
+        </div>
+    </div>
+</body>
+</html>

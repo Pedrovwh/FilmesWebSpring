@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa por filmes</title>
+    <link rel="stylesheet" href="./css/filmesPesq.css">
+</head>
+
+<body onload="carregarFilmes(); carregarGeneros()">
+    <div class="conteiner">
+        <div class="tituloPg">
+            <h1>Pesquisa filmes</h1>
+            <a href="index.html">Voltar para a página principal</a>
+
+            <div style="margin-top: 20px;">
+                <label for="tipoPesquisa">Pesquisar por:</label>
+                <select id="tipoPesquisa" onchange="alternarCamposPesquisa()">
+                    <option value="todos">Listar Todos</option>
+                    <option value="nome">Nome do Filme</option>
+                    <option value="genero">Gênero</option>
+                    <option value="ano">Intervalo de Anos</option>
+                </select>
+            </div>
+
+            <div id="filtros-container" style="margin-top: 20px;">
+                <div id="campo-nome" class="filtro-group" style="display:none;">
+                    <input type="text" id="pesquisa" placeholder="Digite o nome do Filme...">
+                    <button onclick="pesquisarFilmes()">Pesquisar</button>
+                </div>
+
+                <div id="campo-genero" class="filtro-group" style="display:none;">
+                    <select name="genero" id="genero" onchange="pesquisarGeneros()">
+                    </select>
+                </div>
+
+                <div id="campo-ano" class="filtro-group" style="display:none;">
+                    <input type="number" id="min" placeholder="Ano Min">
+                    <input type="number" id="max" placeholder="Ano Max">
+                    <button onclick="pesquisarAno();">Pesquisar Ano</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="resultado-pesquisa">
+            <table id="tabela">
+                <thead>
+                    <td>Titulo</td>
+                    <td>Lançamento</td>
+                    <td>Genero</td>
+                    <td>Thumbnail</td>
+                </thead>
+                <tbody id="resultado">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="modal" id="modal-overlay">
+        <div class="modal-content" id="modal">
+            <span class="close" onclick="fecharPopover()">X</span>
+            <img id="poster" src="" alt="Poster do filme">
+        </div>
+    </div>
+
+</body>
+<script src="./js/pesquisaController.js"></script>
+
+</html>

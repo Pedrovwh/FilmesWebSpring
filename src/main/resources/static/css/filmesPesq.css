@@ -1,0 +1,308 @@
+/* css/filmesPesq.css */
+@import url('index.css'); /* Reaproveita resets e cores */
+
+.tituloPg {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tituloPg a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.filtro-group {
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#tabela img {
+    width: 50px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.2s;
+}
+
+#tabela img:hover {
+    transform: scale(1.1);
+}
+
+/* Modal / Popover */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.modal-content img {
+    max-width: 400px;
+    display: block;
+}
+
+.close {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: var(--primary-color);
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+---------------------
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(231, 229, 229);
+    color: #222;
+}
+
+/* Faixa do topo */
+.tituloPg {
+    width: 100%;
+    background-color: #a8000f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.tituloPg h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+/* Link de voltar */
+.tituloPg > a {
+    display: inline-block;
+    text-decoration: none;
+    color: #a8000f;
+    background-color: white;
+    border: 2px solid white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: 0.2s;
+}
+
+.tituloPg > a:hover {
+    background-color: #f3f3f3;
+}
+
+/* Container principal */
+.conteiner {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Área dos filtros */
+.tituloPg label {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.tituloPg select,
+.tituloPg input {
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+}
+
+.tituloPg select:focus,
+.tituloPg input:focus {
+    border-color: #a8000f;
+}
+
+/* Grupos de filtro */
+#filtros-container {
+    margin-top: 20px;
+}
+
+.filtro-group {
+    margin-top: 15px;
+}
+
+/* Botões */
+button {
+    padding: 10px 18px;
+    background-color: white;
+    color: #a8000f;
+    border: 2px solid #a8000f;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-left: 8px;
+}
+
+button:hover {
+    background-color: #a8000f;
+    color: white;
+}
+
+/* Card da tabela */
+#resultado-pesquisa {
+    width: 70%;
+    max-width: 950px;
+    margin: 35px auto;
+    background-color: rgb(243, 241, 241);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    padding: 20px;
+}
+
+/* Tabela */
+#tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+#tabela thead {
+    background-color: #a8000f;
+    color: white;
+}
+
+#tabela thead td {
+    padding: 14px;
+    font-weight: bold;
+}
+
+#tabela tbody td {
+    padding: 14px;
+    border-bottom: 1px solid #d3d3d3;
+}
+
+/* Thumbnail */
+#tabela img {
+    width: 80px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#tabela img:hover {
+    transform: scale(1.05);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    max-height: 90vh;
+    text-align: center;
+}
+
+.modal-content img {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: 6px;
+}
+
+.close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #a8000f;
+    cursor: pointer;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    #resultado-pesquisa {
+        width: 90%;
+    }
+
+    .tituloPg h1 {
+        font-size: 30px;
+    }
+
+    .filtro-group input,
+    .filtro-group select,
+    .filtro-group button {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    #tabela {
+        font-size: 14px;
+    }
+
+    #tabela thead td,
+    #tabela tbody td {
+        padding: 10px 6px;
+    }
+
+    .tituloPg h1 {
+        font-size: 24px;
+    }
+}
